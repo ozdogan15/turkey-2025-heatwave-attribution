@@ -57,7 +57,7 @@ by `src/gmst_covariate.py`.
   `cmip6_alpha_histonly_fits.csv` — per-model fitted GEV alpha over, respectively,
   the observation-matched 1980–2025 window, the full 1950–2100 transient, and the
   CMIP6 historical period; produced by `src/cmip6_alpha_validation.py` and read by
-  `figures/plot_figure8.py`.
+  `figures/plot_figure9.py`.
 
 **Ensemble members** (as distributed in NEX-GDDP-CMIP6): r1i1p1f1 for 13 models;
 r1i1p1f2 for CNRM-CM6-1 and UKESM1-0-LL; r3i1p1f1 for FGOALS-g3.
@@ -69,7 +69,7 @@ r1i1p1f2 for CNRM-CM6-1 and UKESM1-0-LL; r3i1p1f1 for FGOALS-g3.
 
 MERRA-2 anomaly GeoTIFFs relative to the 1991–2020 JJA climatology, for the
 July-2000 comparison period and the two 2025 pulses. Used by
-`figures/plot_figure7.py` (5×3 synoptic composite) and `figures/plot_figure9.py`
+`figures/plot_figure7.py` (5×3 synoptic composite) and `figures/plot_figure8.py`
 (eddy height).
 
 - `MERRA2_Synoptic_Pulse1/`, `MERRA2_Synoptic_Pulse2/` — `z500`, `z250`, `t850`,

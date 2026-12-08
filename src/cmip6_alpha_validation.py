@@ -28,7 +28,7 @@ Notes
 Usage:
     python cmip6_alpha_validation.py /path/to/csv_dir
     python cmip6_alpha_validation.py /path/to/csv_dir --hist-only
-    python cmip6_alpha_validation.py /path/to/csv_dir --obs-alpha 2.60 2.94
+    python cmip6_alpha_validation.py /path/to/csv_dir --obs-alpha 1.91 2.89
 
 Dependencies: numpy, scipy, pandas, matplotlib
 """
@@ -131,8 +131,8 @@ def main():
     ap.add_argument("--years", type=int, nargs=2, default=None, metavar=("START","END"),
                     help="fit models over this year range instead, e.g. --years 1980 2025 "
                          "to match the observational record (uses the historical+ssp splice)")
-    ap.add_argument("--obs-alpha", type=float, nargs="+", default=[2.60, 2.94],
-                    help="observed alpha value(s) to overlay (default GSOD 2.60, CPC 2.94)")
+    ap.add_argument("--obs-alpha", type=float, nargs="+", default=[1.91, 2.89],
+                    help="observed alpha value(s) to overlay (default GSOD 1.91, CPC 2.89)")
     ap.add_argument("--nboot", type=int, default=500)
     ap.add_argument("--out", default="cmip6_alpha")
     args = ap.parse_args()

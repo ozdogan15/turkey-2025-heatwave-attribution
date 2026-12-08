@@ -632,10 +632,10 @@ def plot_three_dataset_comparison(cpc_reg, cpc_attr, cpc_ns, n_stns=173):
          f"+{cerra.get('intensity_shift',0):.1f}" if cerra else "N/A",
          f"+{cpc_attr['intensity_shift']:.1f}"],
         ["GEV α (°C/°C GMST)",
-         "2.60", "—",
+         "1.91", "—",
          f"{cpc_ns['alpha']:.3f}"],
         ["ΔAIC",
-         "22.7", "10.9",
+         "13.4", "10.9",
          f"{cpc_ns['delta_aic']:.1f}"],
     ]
 

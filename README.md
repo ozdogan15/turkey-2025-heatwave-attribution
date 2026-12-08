@@ -2,9 +2,9 @@
 
 Analysis code and derived data for:
 
-> Özdoğan, M., Türkeş, M., and Alexander, A. (2026). Unprecedented Heat in Turkey:
+> Özdoğan, M., Türkeş, M., and Alexander, G. A. (2026). Unprecedented Heat in Turkey:
 > Attribution of the 2025 Summer Heatwave to Anthropogenic Climate Change.
-> *Environmental Research: Climate* [in review]. DOI: [to be added on acceptance]
+> *Environmental Research: Climate* (accepted, in press). DOI: forthcoming
 
 This repository provides the code and derived datasets needed to reproduce the
 attribution analysis, figures, and tables in the paper.
@@ -157,7 +157,7 @@ scipy, and pandas.
 ## Citation
 
 If you use this code or data, please cite the paper above. The archived release
-of this repository is available at [Zenodo DOI — to be added].
+of this repository will be deposited at Zenodo on publication (DOI forthcoming).
 
 ## License
 

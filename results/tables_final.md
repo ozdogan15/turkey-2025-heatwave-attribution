@@ -76,7 +76,7 @@ All 2,000 bootstrap refits converged. Same 41 stations and station-years in both
 | GSOD (stations, fixed network) | 1.91 | regional |
 | CPC (gridded observations) | 2.89 | regional |
 
-Reproduce with `src/cmip6_alpha_validation.py` (fits) and `figures/plot_figure8.py`.
+Reproduce with `src/cmip6_alpha_validation.py` (fits) and `figures/plot_figure9.py`.
 
 ## Table 3 (synoptic) — note
 

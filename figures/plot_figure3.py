@@ -185,10 +185,13 @@ def main():
         tlabel = f"Trend: {slope:+.2f} °C/decade"
         if args.show_p:
             tlabel += f" ({pstr(pval)})"
+        # GSOD 2025 label at 1 decimal (38.6) to match Table 1 / §4.1; CERRA/CPC
+        # keep 2 decimals exactly as in the submitted figure (37.79 / 38.87).
+        v2025_dec = 1 if key == "GSOD" else 2
         handles = [
             Line2D([0], [0], color=C_MEAN, lw=LW_MEAN, label="Regional mean"),
             Line2D([0], [0], marker="o", color=C_2025, ls="", ms=6,
-                   label=(f"2025: {float(v2025.iloc[0]):.2f} °C" if len(v2025) else "2025: n/a")),
+                   label=(f"2025: {float(v2025.iloc[0]):.{v2025_dec}f} °C" if len(v2025) else "2025: n/a")),
             Line2D([0], [0], color=C_TREND, lw=LW_TREND, ls="--", label=tlabel),
         ]
         if stn is not None and len(stn):
